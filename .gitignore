@@ -43,3 +43,9 @@ Thumbs.db
 .vscode/*
 !.vscode/settings.json
 !.vscode/extensions.json
+# Model artifacts & large weights
+artifacts/
+*.safetensors
+*.bin
+*.pt
+*.pth
