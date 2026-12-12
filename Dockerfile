@@ -3,7 +3,7 @@
 ENV PYTHONDONTWRITEBYTECODE=1 \
     PYTHONUNBUFFERED=1 \
     PIP_NO_CACHE_DIR=1 \
-    NER_MODEL_DIR=artifacts/banglabert-ner/best_model \
+    NER_MODEL_DIR=samiraakter1407/banglabert-medner \
     LABEL_SCHEMA_PATH=data/processed/label_schema.json \
     CONCEPT_INDEX_DIR=artifacts/concept_index \
     API_HOST=0.0.0.0 \
@@ -22,7 +22,11 @@ RUN pip install --upgrade pip \
     && pip install -r requirements.txt
 
 COPY src/ ./src/
-COPY data/processed/ ./data/processed/
-COPY artifacts/ ./artifacts/
+COPY data/ ./data/
+COPY artifacts/concept_index/ ./artifacts/concept_index/
+COPY start.sh ./start.sh
+RUN chmod +x ./start.sh
 
-EXPOSE 8000 8501
+EXPOSE 7860 8000 8501
+
+CMD ["./start.sh"]
