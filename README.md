@@ -1,3 +1,12 @@
+﻿---
+title: BanglaMedNER-LIVE
+emoji: 🩺
+colorFrom: blue
+colorTo: indigo
+sdk: gradio
+app_file: app.py
+pinned: false
+---
 # BanglaMedNER-LIVE
 
 **Cross-Lingual Bangla Medical Entity Recognition and Concept Alignment System**
@@ -7,7 +16,7 @@ BanglaMedNER-LIVE is an end-to-end clinical NLP web application that extracts me
 * **Live Demo (Hugging Face Spaces):** https://huggingface.co/spaces/samiraakter1407/BanglaMedNER-live
 * **Fine-Tuned Model Weights:** https://huggingface.co/samiraakter1407/banglabert-medner
 * **Source Repository:** https://github.com/samiraakter1407/BanglaMedNER-LIVE
-* **Demo Video:** *(Add unlisted YouTube link here after recording)*
+- **Demo Video:** https://youtu.be/iT9xdWcojok
 
 ---
 
