@@ -33,4 +33,13 @@ Bangla Clinical Text
 └───────────────────┘      └───────┬──────────────────┬─────────┘
                                    │                  │
                     ┌──────────────▼──┐            ┌──▼──────────────────┐
-                    │ Fine-Tuned NER  │            │  Rule/
+                    │ Fine-Tuned NER  │            │  Rule/Dictionary    │
+                    │  (BanglaBERT)   │            │      Baseline       │
+                    └──────────────┬──┘            └─────────────────────┘
+                                   │
+                                   ▼
+                    ┌─────────────────────────────┐
+                    │   Concept Alignment Engine  │
+                    │ (Sentence-Transformers +    │
+                    │         FAISS Index)        │
+                    └─────────────────────────────┘
