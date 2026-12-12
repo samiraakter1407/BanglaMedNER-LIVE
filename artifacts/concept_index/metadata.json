@@ -1,0 +1,595 @@
+[
+  {
+    "row_index": 0,
+    "concept_id": "MEDCON_001",
+    "preferred_term": "Fever",
+    "category": "SYMPTOM",
+    "synonyms": [
+      "Pyrexia",
+      "Elevated body temperature",
+      "High temperature"
+    ],
+    "source": "Curated Clinical Reference (SNOMED/ICD-aligned)",
+    "indexed_text": "Fever (SYMPTOM) | Synonyms: Pyrexia, Elevated body temperature, High temperature"
+  },
+  {
+    "row_index": 1,
+    "concept_id": "MEDCON_002",
+    "preferred_term": "Headache",
+    "category": "SYMPTOM",
+    "synonyms": [
+      "Cephalalgia",
+      "Head pain"
+    ],
+    "source": "Curated Clinical Reference (SNOMED/ICD-aligned)",
+    "indexed_text": "Headache (SYMPTOM) | Synonyms: Cephalalgia, Head pain"
+  },
+  {
+    "row_index": 2,
+    "concept_id": "MEDCON_003",
+    "preferred_term": "Cough",
+    "category": "SYMPTOM",
+    "synonyms": [
+      "Tussis",
+      "Dry cough",
+      "Wet cough"
+    ],
+    "source": "Curated Clinical Reference (SNOMED/ICD-aligned)",
+    "indexed_text": "Cough (SYMPTOM) | Synonyms: Tussis, Dry cough, Wet cough"
+  },
+  {
+    "row_index": 3,
+    "concept_id": "MEDCON_004",
+    "preferred_term": "Shortness of breath",
+    "category": "SYMPTOM",
+    "synonyms": [
+      "Dyspnea",
+      "Breathlessness",
+      "Difficulty breathing"
+    ],
+    "source": "Curated Clinical Reference (SNOMED/ICD-aligned)",
+    "indexed_text": "Shortness of breath (SYMPTOM) | Synonyms: Dyspnea, Breathlessness, Difficulty breathing"
+  },
+  {
+    "row_index": 4,
+    "concept_id": "MEDCON_005",
+    "preferred_term": "Chest pain",
+    "category": "SYMPTOM",
+    "synonyms": [
+      "Thoracic pain",
+      "Anginal pain"
+    ],
+    "source": "Curated Clinical Reference (SNOMED/ICD-aligned)",
+    "indexed_text": "Chest pain (SYMPTOM) | Synonyms: Thoracic pain, Anginal pain"
+  },
+  {
+    "row_index": 5,
+    "concept_id": "MEDCON_006",
+    "preferred_term": "Nausea",
+    "category": "SYMPTOM",
+    "synonyms": [
+      "Queasiness",
+      "Stomach sickness"
+    ],
+    "source": "Curated Clinical Reference (SNOMED/ICD-aligned)",
+    "indexed_text": "Nausea (SYMPTOM) | Synonyms: Queasiness, Stomach sickness"
+  },
+  {
+    "row_index": 6,
+    "concept_id": "MEDCON_007",
+    "preferred_term": "Vomiting",
+    "category": "SYMPTOM",
+    "synonyms": [
+      "Emesis",
+      "Throwing up"
+    ],
+    "source": "Curated Clinical Reference (SNOMED/ICD-aligned)",
+    "indexed_text": "Vomiting (SYMPTOM) | Synonyms: Emesis, Throwing up"
+  },
+  {
+    "row_index": 7,
+    "concept_id": "MEDCON_008",
+    "preferred_term": "Diarrhea",
+    "category": "SYMPTOM",
+    "synonyms": [
+      "Loose stools",
+      "Watery stools"
+    ],
+    "source": "Curated Clinical Reference (SNOMED/ICD-aligned)",
+    "indexed_text": "Diarrhea (SYMPTOM) | Synonyms: Loose stools, Watery stools"
+  },
+  {
+    "row_index": 8,
+    "concept_id": "MEDCON_009",
+    "preferred_term": "Fatigue",
+    "category": "SYMPTOM",
+    "synonyms": [
+      "Tiredness",
+      "Exhaustion",
+      "Lethargy"
+    ],
+    "source": "Curated Clinical Reference (SNOMED/ICD-aligned)",
+    "indexed_text": "Fatigue (SYMPTOM) | Synonyms: Tiredness, Exhaustion, Lethargy"
+  },
+  {
+    "row_index": 9,
+    "concept_id": "MEDCON_010",
+    "preferred_term": "Dizziness",
+    "category": "SYMPTOM",
+    "synonyms": [
+      "Vertigo",
+      "Lightheadedness"
+    ],
+    "source": "Curated Clinical Reference (SNOMED/ICD-aligned)",
+    "indexed_text": "Dizziness (SYMPTOM) | Synonyms: Vertigo, Lightheadedness"
+  },
+  {
+    "row_index": 10,
+    "concept_id": "MEDCON_011",
+    "preferred_term": "Abdominal pain",
+    "category": "SYMPTOM",
+    "synonyms": [
+      "Stomach ache",
+      "Belly pain",
+      "Abdominal discomfort"
+    ],
+    "source": "Curated Clinical Reference (SNOMED/ICD-aligned)",
+    "indexed_text": "Abdominal pain (SYMPTOM) | Synonyms: Stomach ache, Belly pain, Abdominal discomfort"
+  },
+  {
+    "row_index": 11,
+    "concept_id": "MEDCON_012",
+    "preferred_term": "Sore throat",
+    "category": "SYMPTOM",
+    "synonyms": [
+      "Pharyngitis pain",
+      "Throat pain"
+    ],
+    "source": "Curated Clinical Reference (SNOMED/ICD-aligned)",
+    "indexed_text": "Sore throat (SYMPTOM) | Synonyms: Pharyngitis pain, Throat pain"
+  },
+  {
+    "row_index": 12,
+    "concept_id": "MEDCON_013",
+    "preferred_term": "Hypertension",
+    "category": "DISEASE",
+    "synonyms": [
+      "High blood pressure",
+      "HTN",
+      "Arterial hypertension"
+    ],
+    "source": "Curated Clinical Reference (SNOMED/ICD-aligned)",
+    "indexed_text": "Hypertension (DISEASE) | Synonyms: High blood pressure, HTN, Arterial hypertension"
+  },
+  {
+    "row_index": 13,
+    "concept_id": "MEDCON_014",
+    "preferred_term": "Diabetes mellitus",
+    "category": "DISEASE",
+    "synonyms": [
+      "Diabetes",
+      "High blood sugar",
+      "Hyperglycemia"
+    ],
+    "source": "Curated Clinical Reference (SNOMED/ICD-aligned)",
+    "indexed_text": "Diabetes mellitus (DISEASE) | Synonyms: Diabetes, High blood sugar, Hyperglycemia"
+  },
+  {
+    "row_index": 14,
+    "concept_id": "MEDCON_015",
+    "preferred_term": "Dengue fever",
+    "category": "DISEASE",
+    "synonyms": [
+      "Dengue",
+      "Breakbone fever"
+    ],
+    "source": "Curated Clinical Reference (SNOMED/ICD-aligned)",
+    "indexed_text": "Dengue fever (DISEASE) | Synonyms: Dengue, Breakbone fever"
+  },
+  {
+    "row_index": 15,
+    "concept_id": "MEDCON_016",
+    "preferred_term": "Pneumonia",
+    "category": "DISEASE",
+    "synonyms": [
+      "Lung infection",
+      "Pulmonary consolidation"
+    ],
+    "source": "Curated Clinical Reference (SNOMED/ICD-aligned)",
+    "indexed_text": "Pneumonia (DISEASE) | Synonyms: Lung infection, Pulmonary consolidation"
+  },
+  {
+    "row_index": 16,
+    "concept_id": "MEDCON_017",
+    "preferred_term": "Asthma",
+    "category": "DISEASE",
+    "synonyms": [
+      "Bronchial asthma",
+      "Reactive airway disease"
+    ],
+    "source": "Curated Clinical Reference (SNOMED/ICD-aligned)",
+    "indexed_text": "Asthma (DISEASE) | Synonyms: Bronchial asthma, Reactive airway disease"
+  },
+  {
+    "row_index": 17,
+    "concept_id": "MEDCON_018",
+    "preferred_term": "Anemia",
+    "category": "DISEASE",
+    "synonyms": [
+      "Low hemoglobin",
+      "Iron deficiency anemia"
+    ],
+    "source": "Curated Clinical Reference (SNOMED/ICD-aligned)",
+    "indexed_text": "Anemia (DISEASE) | Synonyms: Low hemoglobin, Iron deficiency anemia"
+  },
+  {
+    "row_index": 18,
+    "concept_id": "MEDCON_019",
+    "preferred_term": "Tuberculosis",
+    "category": "DISEASE",
+    "synonyms": [
+      "TB",
+      "Pulmonary tuberculosis"
+    ],
+    "source": "Curated Clinical Reference (SNOMED/ICD-aligned)",
+    "indexed_text": "Tuberculosis (DISEASE) | Synonyms: TB, Pulmonary tuberculosis"
+  },
+  {
+    "row_index": 19,
+    "concept_id": "MEDCON_020",
+    "preferred_term": "Gastritis",
+    "category": "DISEASE",
+    "synonyms": [
+      "Stomach lining inflammation",
+      "Peptic irritation"
+    ],
+    "source": "Curated Clinical Reference (SNOMED/ICD-aligned)",
+    "indexed_text": "Gastritis (DISEASE) | Synonyms: Stomach lining inflammation, Peptic irritation"
+  },
+  {
+    "row_index": 20,
+    "concept_id": "MEDCON_021",
+    "preferred_term": "Malaria",
+    "category": "DISEASE",
+    "synonyms": [
+      "Plasmodium infection",
+      "Malarial fever"
+    ],
+    "source": "Curated Clinical Reference (SNOMED/ICD-aligned)",
+    "indexed_text": "Malaria (DISEASE) | Synonyms: Plasmodium infection, Malarial fever"
+  },
+  {
+    "row_index": 21,
+    "concept_id": "MEDCON_022",
+    "preferred_term": "Coronary artery disease",
+    "category": "DISEASE",
+    "synonyms": [
+      "CAD",
+      "Ischemic heart disease",
+      "IHD"
+    ],
+    "source": "Curated Clinical Reference (SNOMED/ICD-aligned)",
+    "indexed_text": "Coronary artery disease (DISEASE) | Synonyms: CAD, Ischemic heart disease, IHD"
+  },
+  {
+    "row_index": 22,
+    "concept_id": "MEDCON_023",
+    "preferred_term": "Paracetamol",
+    "category": "MEDICATION",
+    "synonyms": [
+      "Acetaminophen",
+      "Napa",
+      "Antipyretic analgesic"
+    ],
+    "source": "Curated Clinical Reference (WHO Essential Medicines / DrugBank)",
+    "indexed_text": "Paracetamol (MEDICATION) | Synonyms: Acetaminophen, Napa, Antipyretic analgesic"
+  },
+  {
+    "row_index": 23,
+    "concept_id": "MEDCON_024",
+    "preferred_term": "Amoxicillin",
+    "category": "MEDICATION",
+    "synonyms": [
+      "Amoxycillin",
+      "Beta-lactam antibiotic"
+    ],
+    "source": "Curated Clinical Reference (WHO Essential Medicines / DrugBank)",
+    "indexed_text": "Amoxicillin (MEDICATION) | Synonyms: Amoxycillin, Beta-lactam antibiotic"
+  },
+  {
+    "row_index": 24,
+    "concept_id": "MEDCON_025",
+    "preferred_term": "Azithromycin",
+    "category": "MEDICATION",
+    "synonyms": [
+      "Macrolide antibiotic",
+      "Azithro"
+    ],
+    "source": "Curated Clinical Reference (WHO Essential Medicines / DrugBank)",
+    "indexed_text": "Azithromycin (MEDICATION) | Synonyms: Macrolide antibiotic, Azithro"
+  },
+  {
+    "row_index": 25,
+    "concept_id": "MEDCON_026",
+    "preferred_term": "Metformin",
+    "category": "MEDICATION",
+    "synonyms": [
+      "Biguanide",
+      "Oral hypoglycemic"
+    ],
+    "source": "Curated Clinical Reference (WHO Essential Medicines / DrugBank)",
+    "indexed_text": "Metformin (MEDICATION) | Synonyms: Biguanide, Oral hypoglycemic"
+  },
+  {
+    "row_index": 26,
+    "concept_id": "MEDCON_027",
+    "preferred_term": "Omeprazole",
+    "category": "MEDICATION",
+    "synonyms": [
+      "Proton pump inhibitor",
+      "PPI"
+    ],
+    "source": "Curated Clinical Reference (WHO Essential Medicines / DrugBank)",
+    "indexed_text": "Omeprazole (MEDICATION) | Synonyms: Proton pump inhibitor, PPI"
+  },
+  {
+    "row_index": 27,
+    "concept_id": "MEDCON_028",
+    "preferred_term": "Ibuprofen",
+    "category": "MEDICATION",
+    "synonyms": [
+      "NSAID",
+      "Anti-inflammatory analgesic"
+    ],
+    "source": "Curated Clinical Reference (WHO Essential Medicines / DrugBank)",
+    "indexed_text": "Ibuprofen (MEDICATION) | Synonyms: NSAID, Anti-inflammatory analgesic"
+  },
+  {
+    "row_index": 28,
+    "concept_id": "MEDCON_029",
+    "preferred_term": "Insulin",
+    "category": "MEDICATION",
+    "synonyms": [
+      "Regular insulin",
+      "Subcutaneous insulin"
+    ],
+    "source": "Curated Clinical Reference (WHO Essential Medicines / DrugBank)",
+    "indexed_text": "Insulin (MEDICATION) | Synonyms: Regular insulin, Subcutaneous insulin"
+  },
+  {
+    "row_index": 29,
+    "concept_id": "MEDCON_030",
+    "preferred_term": "Amlodipine",
+    "category": "MEDICATION",
+    "synonyms": [
+      "Calcium channel blocker",
+      "CCB"
+    ],
+    "source": "Curated Clinical Reference (WHO Essential Medicines / DrugBank)",
+    "indexed_text": "Amlodipine (MEDICATION) | Synonyms: Calcium channel blocker, CCB"
+  },
+  {
+    "row_index": 30,
+    "concept_id": "MEDCON_031",
+    "preferred_term": "Oral rehydration salts",
+    "category": "MEDICATION",
+    "synonyms": [
+      "ORS",
+      "Electrolyte solution"
+    ],
+    "source": "Curated Clinical Reference (WHO Essential Medicines / DrugBank)",
+    "indexed_text": "Oral rehydration salts (MEDICATION) | Synonyms: ORS, Electrolyte solution"
+  },
+  {
+    "row_index": 31,
+    "concept_id": "MEDCON_032",
+    "preferred_term": "Salbutamol",
+    "category": "MEDICATION",
+    "synonyms": [
+      "Albuterol",
+      "Bronchodilator inhaler"
+    ],
+    "source": "Curated Clinical Reference (WHO Essential Medicines / DrugBank)",
+    "indexed_text": "Salbutamol (MEDICATION) | Synonyms: Albuterol, Bronchodilator inhaler"
+  },
+  {
+    "row_index": 32,
+    "concept_id": "MEDCON_033",
+    "preferred_term": "Complete blood count",
+    "category": "PROCEDURE",
+    "synonyms": [
+      "CBC",
+      "Full blood count",
+      "FBC"
+    ],
+    "source": "Curated Clinical Reference (LOINC / SNOMED-aligned)",
+    "indexed_text": "Complete blood count (PROCEDURE) | Synonyms: CBC, Full blood count, FBC"
+  },
+  {
+    "row_index": 33,
+    "concept_id": "MEDCON_034",
+    "preferred_term": "Blood test",
+    "category": "PROCEDURE",
+    "synonyms": [
+      "Hematology test",
+      "Venous blood draw",
+      "Blood investigation"
+    ],
+    "source": "Curated Clinical Reference (LOINC / SNOMED-aligned)",
+    "indexed_text": "Blood test (PROCEDURE) | Synonyms: Hematology test, Venous blood draw, Blood investigation"
+  },
+  {
+    "row_index": 34,
+    "concept_id": "MEDCON_035",
+    "preferred_term": "Chest X-ray",
+    "category": "PROCEDURE",
+    "synonyms": [
+      "CXR",
+      "Chest radiograph",
+      "X-ray chest"
+    ],
+    "source": "Curated Clinical Reference (LOINC / SNOMED-aligned)",
+    "indexed_text": "Chest X-ray (PROCEDURE) | Synonyms: CXR, Chest radiograph, X-ray chest"
+  },
+  {
+    "row_index": 35,
+    "concept_id": "MEDCON_036",
+    "preferred_term": "Electrocardiogram",
+    "category": "PROCEDURE",
+    "synonyms": [
+      "ECG",
+      "EKG",
+      "Cardiac tracing"
+    ],
+    "source": "Curated Clinical Reference (LOINC / SNOMED-aligned)",
+    "indexed_text": "Electrocardiogram (PROCEDURE) | Synonyms: ECG, EKG, Cardiac tracing"
+  },
+  {
+    "row_index": 36,
+    "concept_id": "MEDCON_037",
+    "preferred_term": "Ultrasonography",
+    "category": "PROCEDURE",
+    "synonyms": [
+      "Ultrasound",
+      "USG",
+      "Sonography"
+    ],
+    "source": "Curated Clinical Reference (LOINC / SNOMED-aligned)",
+    "indexed_text": "Ultrasonography (PROCEDURE) | Synonyms: Ultrasound, USG, Sonography"
+  },
+  {
+    "row_index": 37,
+    "concept_id": "MEDCON_038",
+    "preferred_term": "Blood glucose test",
+    "category": "PROCEDURE",
+    "synonyms": [
+      "Blood sugar test",
+      "Fasting blood glucose",
+      "FBS",
+      "RBS"
+    ],
+    "source": "Curated Clinical Reference (LOINC / SNOMED-aligned)",
+    "indexed_text": "Blood glucose test (PROCEDURE) | Synonyms: Blood sugar test, Fasting blood glucose, FBS, RBS"
+  },
+  {
+    "row_index": 38,
+    "concept_id": "MEDCON_039",
+    "preferred_term": "Urine test",
+    "category": "PROCEDURE",
+    "synonyms": [
+      "Urinalysis",
+      "Urine routine examination",
+      "Urine R/E"
+    ],
+    "source": "Curated Clinical Reference (LOINC / SNOMED-aligned)",
+    "indexed_text": "Urine test (PROCEDURE) | Synonyms: Urinalysis, Urine routine examination, Urine R/E"
+  },
+  {
+    "row_index": 39,
+    "concept_id": "MEDCON_040",
+    "preferred_term": "CT scan",
+    "category": "PROCEDURE",
+    "synonyms": [
+      "Computed tomography",
+      "CAT scan"
+    ],
+    "source": "Curated Clinical Reference (LOINC / SNOMED-aligned)",
+    "indexed_text": "CT scan (PROCEDURE) | Synonyms: Computed tomography, CAT scan"
+  },
+  {
+    "row_index": 40,
+    "concept_id": "MEDCON_041",
+    "preferred_term": "Heart",
+    "category": "ANATOMY",
+    "synonyms": [
+      "Cardiac muscle",
+      "Myocardium"
+    ],
+    "source": "Curated Clinical Reference (FMA / SNOMED-aligned)",
+    "indexed_text": "Heart (ANATOMY) | Synonyms: Cardiac muscle, Myocardium"
+  },
+  {
+    "row_index": 41,
+    "concept_id": "MEDCON_042",
+    "preferred_term": "Lung",
+    "category": "ANATOMY",
+    "synonyms": [
+      "Pulmonary lobe",
+      "Lungs"
+    ],
+    "source": "Curated Clinical Reference (FMA / SNOMED-aligned)",
+    "indexed_text": "Lung (ANATOMY) | Synonyms: Pulmonary lobe, Lungs"
+  },
+  {
+    "row_index": 42,
+    "concept_id": "MEDCON_043",
+    "preferred_term": "Liver",
+    "category": "ANATOMY",
+    "synonyms": [
+      "Hepatic tissue",
+      "Hepar"
+    ],
+    "source": "Curated Clinical Reference (FMA / SNOMED-aligned)",
+    "indexed_text": "Liver (ANATOMY) | Synonyms: Hepatic tissue, Hepar"
+  },
+  {
+    "row_index": 43,
+    "concept_id": "MEDCON_044",
+    "preferred_term": "Kidney",
+    "category": "ANATOMY",
+    "synonyms": [
+      "Renal organ",
+      "Kidneys"
+    ],
+    "source": "Curated Clinical Reference (FMA / SNOMED-aligned)",
+    "indexed_text": "Kidney (ANATOMY) | Synonyms: Renal organ, Kidneys"
+  },
+  {
+    "row_index": 44,
+    "concept_id": "MEDCON_045",
+    "preferred_term": "Stomach",
+    "category": "ANATOMY",
+    "synonyms": [
+      "Gastric organ",
+      "Gaster"
+    ],
+    "source": "Curated Clinical Reference (FMA / SNOMED-aligned)",
+    "indexed_text": "Stomach (ANATOMY) | Synonyms: Gastric organ, Gaster"
+  },
+  {
+    "row_index": 45,
+    "concept_id": "MEDCON_046",
+    "preferred_term": "Brain",
+    "category": "ANATOMY",
+    "synonyms": [
+      "Cerebrum",
+      "Central nervous organ"
+    ],
+    "source": "Curated Clinical Reference (FMA / SNOMED-aligned)",
+    "indexed_text": "Brain (ANATOMY) | Synonyms: Cerebrum, Central nervous organ"
+  },
+  {
+    "row_index": 46,
+    "concept_id": "MEDCON_047",
+    "preferred_term": "Blood",
+    "category": "ANATOMY",
+    "synonyms": [
+      "Whole blood",
+      "Circulating blood"
+    ],
+    "source": "Curated Clinical Reference (FMA / SNOMED-aligned)",
+    "indexed_text": "Blood (ANATOMY) | Synonyms: Whole blood, Circulating blood"
+  },
+  {
+    "row_index": 47,
+    "concept_id": "MEDCON_048",
+    "preferred_term": "Throat",
+    "category": "ANATOMY",
+    "synonyms": [
+      "Pharynx",
+      "Laryngopharynx"
+    ],
+    "source": "Curated Clinical Reference (FMA / SNOMED-aligned)",
+    "indexed_text": "Throat (ANATOMY) | Synonyms: Pharynx, Laryngopharynx"
+  }
+]

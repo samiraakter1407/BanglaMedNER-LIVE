@@ -1,0 +1,9 @@
+{
+  "model_name": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "metric": "cosine_similarity_via_normalized_ip",
+  "faiss_index_type": "IndexFlatIP",
+  "dimension": 384,
+  "num_concepts": 48,
+  "index_file": "artifacts\\concept_index\\concepts.index",
+  "metadata_file": "artifacts\\concept_index\\metadata.json"
+}
